@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Render chicken skin crisp, simmer thighs and kombu 40 min, whisk 30ml "
-    "soy-mirin tare and skin oil into 350ml broth, add 90-sec alkaline "
-    "noodles, shredded meat, 6.5-min egg, scallions, crackling skin."
+    "Render skin of 2 thighs crisp, simmer thighs, 5g kombu 40 min, whisk "
+    "30ml soy-mirin tare, 1 tbsp skin oil into 350ml broth, add 90-sec "
+    "noodles, meat, 6.5-min egg, scallions, crackling skin."
 )
 
 
